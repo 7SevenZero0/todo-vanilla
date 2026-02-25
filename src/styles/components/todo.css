@@ -45,6 +45,11 @@
     color: var(--color-grey-4);
   }
 
+/*  &:focus-visible {*/
+/*    outline: 2px dashed var(--color-black);*/
+/*    outline-offset: 4px;*/
+/*  }*/
+
   &:not(.is-visible) {
     opacity: 0;
     visibility: hidden;
